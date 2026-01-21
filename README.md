@@ -81,3 +81,23 @@ npm install
 ### 2. Start the development server
 
 npm start
+
+
+## Environment Variables
+
+This project uses environment variables for OAuth configuration.
+
+Create a `.env` file in the project root and add:
+
+REACT_APP_TIKTOK_CLIENT_ID=awfzg8tgnenvj8rd
+
+For security reasons, client credentials are not committed to the repository.
+
+
+## Assumptions & Limitations
+
+- TikTok Ads APIs are mocked due to geo and permission restrictions
+- No real ads are created or published
+- No backend services are used
+- The focus is on frontend logic, validation, and error handling
+
